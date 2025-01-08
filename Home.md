@@ -1,3 +1,4 @@
-Welcome to the Jade_Juba wiki!
+## Jade's Wiki
+Welcome!
 
-**Journal entries**
+## Journal entries
