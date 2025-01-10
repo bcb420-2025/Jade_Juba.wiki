@@ -3,4 +3,5 @@ Hi! I'm Jade, a 4th year Molecular Genetics Specialist looking to gain a basic s
 
 ## Journal entries
 
-[Setting up Docker (01-07 to 01-09)](https://github.com/bcb420-2025/Jade_Juba/wiki/Setting-up-Docker-(01%E2%80%9007-to-01%E2%80%9009))
+#### January
+* [Setting up Docker (01-07 to 01-09)](https://github.com/bcb420-2025/Jade_Juba/wiki/Setting-up-Docker-(01%E2%80%9007-to-01%E2%80%9009))
