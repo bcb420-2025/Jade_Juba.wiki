@@ -9,4 +9,4 @@ My entries are formatted with a title and the date in the form of MM.DD in paren
 #### January
 > [Setting up Docker (01.07 - 01.09)](https://github.com/bcb420-2025/Jade_Juba/wiki/Setting-up-Docker-(01.07-%E2%80%90-01.09))
 
-> [Simple gene expression matrix homework assignment (01.09 - 01.11)](https://github.com/bcb420-2025/Jade_Juba/wiki/Simple-gene-expression-matrix-homework-assignment-(01.09---01.11))
+> [Simple gene expression matrix homework assignment (01.09 - 01.11)](https://github.com/bcb420-2025/Jade_Juba/wiki/Simple-gene-expression-matrix-homework-assignment-(01.09-%E2%80%90-01.11))
