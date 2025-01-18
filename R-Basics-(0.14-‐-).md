@@ -18,3 +18,5 @@ To create a container based on the course base, I entered the following command 
 ![01_test_file](https://github.com/user-attachments/assets/29563ada-db0a-4e7e-af14-1763ccf080ce)
 
 ### 2.11.1 Exercise
+
+I created a new Notebook and installed seqinr. 
